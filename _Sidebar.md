@@ -7,3 +7,4 @@
 * [Permissions](Permissions)
 * [Configuration](Configuration)
 * [Commands](Commands)
+* [Help, Support & Feedback](Help,-Support,-Feedback)
