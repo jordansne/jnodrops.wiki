@@ -1,5 +1,3 @@
-# Configuration
-
 The configuration file in `/plugins/JNoDrops/config.yaml` contains some settings for plugin configuration. Below are descriptions of the available settings:
 
 ```yaml
