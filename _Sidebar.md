@@ -2,7 +2,7 @@
 
 * [Home](Home)
 
-[Getting Started](GettingStarted)
+[Getting Started](Getting-Started)
 
 * [Permissions](Permissions)
 * [Configuration](Configuration)
