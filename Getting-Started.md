@@ -1,6 +1,4 @@
-# Getting Started
-
-## 1) Setting Permissions
+# 1) Setting Permissions
 
 **Important**: When the plugin is first installed, all plugins become active (and thus a lot of functionality is limited), so please read thoroughly of the plugin's behaviour to add permissions for the rule you want to allow:
 
@@ -14,9 +12,6 @@
 
 See [Permissions](https://github.com/jordansne/jnodrops/wiki/Permissions) to see a list of permissions to **allow those actions**.
 
-## 2) Adjusting Configuration
+# 2) Adjusting Configuration
 
 Deny messages are fully customizable. To change messages and other miscellaneous settings see [Configuration](https://github.com/jordansne/jnodrops/wiki/Configuration).
-
-
-
