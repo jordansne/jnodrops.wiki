@@ -6,4 +6,4 @@ Welcome to the JNoDrops wiki!
 2. [Permissions](Permissions)
 3. [Configuration](Configuration)
 4. [Commands](Commands)
-5. [Help & Support]()
+5. [Help, Support & Feedback](Help,-Support,-Feedback)
