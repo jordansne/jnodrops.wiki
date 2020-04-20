@@ -2,7 +2,8 @@ Welcome to the JNoDrops wiki!
 
 # Table of Contents
 
-1. [Getting Started](https://github.com/jordansne/jnodrops/wiki/Getting-Started)
-2. [Permissions](https://github.com/jordansne/jnodrops/wiki/Permissions)
-3. [Configuration](https://github.com/jordansne/jnodrops/wiki/Configuration)
-3. [Commands](https://github.com/jordansne/jnodrops/wiki/Commands)
+1. [Getting Started](Getting-Started)
+2. [Permissions](Permissions)
+3. [Configuration](Configuration)
+4. [Commands](Commands)
+5. [Help & Support]()
