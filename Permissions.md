@@ -1,5 +1,3 @@
-# Permissions
-
 Use these commands to allow actions. If not given to the player, the action is disabled.
 
 | Permission Node               | Description                                                  | Default Grant |
