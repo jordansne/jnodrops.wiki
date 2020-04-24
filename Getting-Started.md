@@ -1,8 +1,8 @@
 # 1) Setting Permissions
 
-**Important**: When the plugin is first installed, all plugins become active (and thus a lot of functionality is limited), so please read thoroughly of the plugin's behaviour to add permissions for the rule you want to allow:
+**Important**: When the plugin is first installed, all limitations become active (and thus a lot of functionality is limited), so please read thoroughly of the plugin's behaviour to add permissions for the rule you want to allow:
 
-**By default (i.e. players without permission), the following rules will become active:**
+**By default (i.e. players without permission), the following limitations will become active:**
 * Players cannot pickup items.
 * Players cannot drop items.
 * Players who do drop items will have the item drop deleted.
@@ -10,7 +10,7 @@
 * Players cannot use potions.
 * Players who do use potions will have the empty bottle deleted upon using the potion.
 
-See [Permissions](https://github.com/jordansne/jnodrops/wiki/Permissions) to see a list of permissions to **allow those actions**.
+See [Permissions](https://github.com/jordansne/jnodrops/wiki/Permissions) to see a list of permissions to **disable these limitations**.
 
 # 2) Adjusting Configuration
 
